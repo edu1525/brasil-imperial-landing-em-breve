@@ -1,896 +1,206 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Casa Residencial Gramados - Construtora Brasil Imperial</title>
-    <meta name="description"
-        content="Casa incrível no Residencial Gramados, Franca-SP. 220m² terreno, 160m² construída, 3 dormitórios, piscina aquecida, casa automatizada.">
-    
-    <!-- SEO Meta Tags -->
-    <meta name="keywords" content="casa, Residencial Gramados, Franca-SP, Brasil Imperial, imóvel, 3 dormitórios, piscina, casa automatizada, venda">
-    <meta name="author" content="Brasil Imperial">
-    <meta name="robots" content="index, follow">
-    <meta name="language" content="pt-BR">
-    <meta name="geo.region" content="BR-SP">
-    <meta name="geo.placename" content="Franca">
-    
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://construtorabrasilimperial.com.br/casa-gramados.html">
-    <meta property="og:title" content="Casa Residencial Gramados - Construtora Brasil Imperial">
-    <meta property="og:description" content="Casa incrível no Residencial Gramados, Franca-SP. 220m² terreno, 160m² construída, 3 dormitórios, piscina aquecida, casa automatizada.">
-    <meta property="og:image" content="https://construtorabrasilimperial.com.br/logo.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:site_name" content="Brasil Imperial">
-    <meta property="og:locale" content="pt_BR">
-    
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://construtorabrasilimperial.com.br/casa-gramados.html">
-    <meta property="twitter:title" content="Casa Residencial Gramados - Construtora Brasil Imperial">
-    <meta property="twitter:description" content="Casa incrível no Residencial Gramados, Franca-SP. 220m² terreno, 160m² construída, 3 dormitórios, piscina aquecida, casa automatizada.">
-    <meta property="twitter:image" content="https://construtorabrasilimperial.com.br/logo.png">
-    
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://construtorabrasilimperial.com.br/casa-gramados.html">
-    
-    <!-- Favicon -->
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏡</text></svg>">
-    <link rel="apple-touch-icon" href="logo.png">
-    
-    <!-- Fonts and Styles -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    
-    <!-- Structured Data (JSON-LD) -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "House",
-        "name": "Casa no Residencial Gramados",
-        "description": "Casa incrível no Residencial Gramados, Franca-SP. 220m² terreno, 160m² construída, 3 dormitórios, piscina aquecida, casa automatizada.",
-        "url": "https://construtorabrasilimperial.com.br/casa-gramados.html",
-        "image": "https://construtorabrasilimperial.com.br/logo.png",
-        "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Franca",
-            "addressRegion": "SP",
-            "addressCountry": "BR",
-            "streetAddress": "Residencial Gramados"
-        },
-        "numberOfRooms": 3,
-        "floorSize": {
-            "@type": "QuantitativeValue",
-            "value": 160,
-            "unitCode": "MTK"
-        },
-        "floorSize": {
-            "@type": "QuantitativeValue",
-            "value": 220,
-            "unitCode": "MTK"
-        },
-        "amenityFeature": [
-            {
-                "@type": "LocationFeatureSpecification",
-                "name": "Piscina aquecida"
-            },
-            {
-                "@type": "LocationFeatureSpecification",
-                "name": "Casa automatizada"
-            },
-            {
-                "@type": "LocationFeatureSpecification",
-                "name": "Garagem para 2 carros"
-            },
-            {
-                "@type": "LocationFeatureSpecification",
-                "name": "Área gourmet"
-            }
-        ],
-        "offers": {
-            "@type": "Offer",
-            "price": "890000",
-            "priceCurrency": "BRL",
-            "availability": "https://schema.org/InStock",
-            "seller": {
-                "@type": "Organization",
-                "name": "Brasil Imperial"
-            }
-        },
-        "provider": {
-            "@type": "Organization",
-            "name": "Brasil Imperial",
-            "url": "https://construtorabrasilimperial.com.br"
-        }
-    }
-    </script>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            background-color: #f8f9fa;
-        }
-
-        .header {
-            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 50%, #1a1a1a 100%);
-            color: white;
-            padding: 0;
-            position: fixed;
-            width: 100%;
-            top: 0;
-            z-index: 1000;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
-            border-bottom: 2px solid #ffd700;
-        }
-
-        .header-content {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 0 2rem;
-        }
-
-        .logo {
-            max-height: 90px;
-            transition: transform 0.3s ease;
-        }
-
-        .logo:hover {
-            transform: scale(1.05);
-        }
-
-        .back-button {
-            color: white;
-            text-decoration: none;
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            font-weight: bold;
-            padding: 0.5rem 1rem;
-            border-radius: 25px;
-            transition: all 0.3s ease;
-        }
-
-        .back-button:hover {
-            background: rgba(255, 215, 0, 0.1);
-            color: #ffd700;
-            transform: translateY(-2px);
-        }
-
-        .hero {
-            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('images/gramados/20250607_145920.jpg');
-            background-size: cover;
-            background-position: center;
-            height: 60vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            color: white;
-            margin-top: 90px;
-        }
-
-        .hero-content h1 {
-            font-size: 3rem;
-            margin-bottom: 1rem;
-            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
-            background: linear-gradient(45deg, #ffd700, #ffed4e);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        .hero-content p {
-            font-size: 1.2rem;
-            margin-bottom: 2rem;
-            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
-        }
-
-        .price-tag {
-            background: linear-gradient(45deg, #ffd700, #ffed4e);
-            color: #1a1a1a;
-            padding: 1rem 2rem;
-            border-radius: 50px;
-            font-size: 1.5rem;
-            font-weight: bold;
-            display: inline-block;
-            box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 2rem;
-        }
-
-        .property-details {
-            padding: 4rem 0;
-            background: white;
-        }
-
-        .details-grid {
-            display: grid;
-            grid-template-columns: 2fr 1fr;
-            gap: 4rem;
-            margin-top: 2rem;
-        }
-
-        .main-content h2 {
-            font-size: 2rem;
-            margin-bottom: 1.5rem;
-            color: #1a1a1a;
-            position: relative;
-        }
-
-        .main-content h2::after {
-            content: '';
-            position: absolute;
-            bottom: -10px;
-            left: 0;
-            width: 60px;
-            height: 3px;
-            background: linear-gradient(45deg, #ffd700, #ffed4e);
-            border-radius: 2px;
-        }
-
-        .location-info {
-            background: #f8f9fa;
-            padding: 1.5rem;
-            border-radius: 10px;
-            margin-bottom: 2rem;
-        }
-
-        .location-info h3 {
-            color: #1a1a1a;
-            margin-bottom: 1rem;
-        }
-
-        .specs-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 1.5rem;
-            margin: 2rem 0;
-        }
-
-        .spec-item {
-            background: #f8f9fa;
-            padding: 1.5rem;
-            border-radius: 10px;
-            text-align: center;
-        }
-
-        .spec-item i {
-            font-size: 2rem;
-            color: #ffd700;
-            margin-bottom: 1rem;
-        }
-
-        .spec-item h4 {
-            color: #1a1a1a;
-            margin-bottom: 0.5rem;
-        }
-
-        .features-list {
-            list-style: none;
-            margin: 2rem 0;
-        }
-
-        .features-list li {
-            padding: 0.5rem 0;
-            border-bottom: 1px solid #eee;
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-        }
-
-        .features-list li:before {
-            content: "✓";
-            color: #ffd700;
-            font-weight: bold;
-        }
-
-        .gallery {
-            padding: 4rem 0;
-            background: #f8f9fa;
-        }
-
-        .gallery-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            margin-top: 2rem;
-        }
-
-        .gallery-item {
-            background: #e9ecef;
-            height: 250px;
-            border-radius: 10px;
-            overflow: hidden;
-            transition: transform 0.3s ease;
-            cursor: pointer;
-            position: relative;
-        }
-
-        .gallery-item img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.3s ease;
-        }
-
-        .gallery-item:hover {
-            transform: scale(1.05);
-        }
-
-        .gallery-item:hover img {
-            transform: scale(1.1);
-        }
-
-        /* Lightbox Modal */
-        .lightbox {
-            display: none;
-            position: fixed;
-            z-index: 2000;
-            left: 0;
-            top: 0;
-            width: 100%;
-            height: 100%;
-            background-color: rgba(0, 0, 0, 0.9);
-            overflow: auto;
-        }
-
-        .lightbox.active {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .lightbox-content {
-            position: relative;
-            max-width: 90%;
-            max-height: 90%;
-            margin: auto;
-        }
-
-        .lightbox-content img {
-            width: 100%;
-            height: auto;
-            max-height: 90vh;
-            object-fit: contain;
-            border-radius: 10px;
-        }
-
-        .lightbox-close {
-            position: absolute;
-            top: -40px;
-            right: 0;
-            color: #fff;
-            font-size: 40px;
-            font-weight: bold;
-            cursor: pointer;
-            transition: color 0.3s ease;
-        }
-
-        .lightbox-close:hover {
-            color: #ffd700;
-        }
-
-        .lightbox-nav {
-            position: absolute;
-            top: 50%;
-            transform: translateY(-50%);
-            background: rgba(255, 255, 255, 0.2);
-            color: #fff;
-            border: none;
-            padding: 15px 20px;
-            font-size: 24px;
-            cursor: pointer;
-            border-radius: 5px;
-            transition: all 0.3s ease;
-        }
-
-        .lightbox-nav:hover {
-            background: rgba(255, 215, 0, 0.5);
-            color: #ffd700;
-        }
-
-        .lightbox-prev {
-            left: 20px;
-        }
-
-        .lightbox-next {
-            right: 20px;
-        }
-
-        .sidebar {
-            background: #f8f9fa;
-            padding: 2rem;
-            border-radius: 15px;
-            height: fit-content;
-            position: sticky;
-            top: 120px;
-            border: 2px solid #ffd700;
-        }
-
-        .contact-card {
-            background: white;
-            padding: 2rem;
-            border-radius: 10px;
-            text-align: center;
-            margin-bottom: 2rem;
-        }
-
-        .contact-card h3 {
-            color: #1a1a1a;
-            margin-bottom: 1rem;
-        }
-
-        .contact-card a {
-            color: inherit;
-            text-decoration: none;
-            transition: color 0.3s ease;
-        }
-
-        .contact-card a:hover {
-            color: #ffd700;
-        }
-
-        .whatsapp-button {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            background: linear-gradient(45deg, #ffd700, #ffed4e);
-            color: #1a1a1a;
-            padding: 1rem 2rem;
-            text-decoration: none;
-            border-radius: 50px;
-            font-weight: bold;
-            font-size: 1.1rem;
-            transition: all 0.3s ease;
-            margin-top: 1rem;
-            width: 100%;
-            justify-content: center;
-        }
-
-        .whatsapp-button:hover {
-            background: linear-gradient(45deg, #ffed4e, #ffd700);
-            transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(255, 215, 0, 0.4);
-        }
-
-        .map-container {
-            background: #e9ecef;
-            height: 300px;
-            border-radius: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #6c757d;
-            margin-top: 2rem;
-        }
-
-        .footer {
-            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
-            color: white;
-            text-align: center;
-            padding: 2rem;
-            border-top: 2px solid #ffd700;
-        }
-
-        /* Botão Voltar ao Topo */
-        .back-to-top {
-            position: fixed;
-            bottom: 30px;
-            right: 30px;
-            width: 50px;
-            height: 50px;
-            background: linear-gradient(45deg, #ffd700, #ffed4e);
-            color: #1a1a1a;
-            border: none;
-            border-radius: 50%;
-            font-size: 1.2rem;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
-            z-index: 1000;
-            opacity: 0;
-            visibility: hidden;
-            transform: translateY(20px);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .back-to-top.show {
-            opacity: 1;
-            visibility: visible;
-            transform: translateY(0);
-        }
-
-        .back-to-top:hover {
-            background: linear-gradient(45deg, #ffed4e, #ffd700);
-            transform: translateY(-3px);
-            box-shadow: 0 6px 20px rgba(255, 215, 0, 0.4);
-        }
-
-        .back-to-top i {
-            font-size: 1.2rem;
-        }
-
-        @media (max-width: 768px) {
-            .details-grid {
-                grid-template-columns: 1fr;
-                gap: 2rem;
-            }
-
-            .hero-content h1 {
-                font-size: 2rem;
-            }
-
-            .specs-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .gallery-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .sidebar {
-                position: static;
-            }
-
-            .back-to-top {
-                bottom: 20px;
-                right: 20px;
-                width: 45px;
-                height: 45px;
-                font-size: 1rem;
-            }
-
-            .back-to-top i {
-                font-size: 1rem;
-            }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Casa no Residencial Gramados | Construtora Brasil Imperial</title>
+  <meta name="description" content="Casa pronta para morar no Residencial Gramados, Franca-SP: 220 m² de terreno, 160 m² construídos, 3 dormitórios (1 suíte), piscina aquecida e automação. R$ 890.000.">
+  <meta name="theme-color" content="#0c0c0d">
+  <link rel="canonical" href="https://construtorabrasilimperial.com.br/casa-gramados.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://construtorabrasilimperial.com.br/casa-gramados.html">
+  <meta property="og:title" content="Casa no Residencial Gramados | Brasil Imperial">
+  <meta property="og:description" content="220 m² de terreno, 3 dormitórios, piscina aquecida e automação. Pronta para morar em Franca-SP.">
+  <meta property="og:image" content="https://construtorabrasilimperial.com.br/assets/img/og-gramados.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/brand/simbolo-dourado.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
 </head>
+<body class="dark page-imovel">
+  <div class="progress" aria-hidden="true"></div>
 
-<body>
-    <!-- Header -->
-    <header class="header">
-        <div class="header-content">
-            <a href="index.html" class="back-button">
-                <i class="fas fa-arrow-left"></i>
-                Voltar
-            </a>
-            <a href="index.html">
-                <img src="logo_white.svg" alt="Brasil Imperial" class="logo">
-            </a>
-            <div></div>
-        </div>
-    </header>
-
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-content">
-            <h1>Casa no Residencial Gramados</h1>
-            <p>Localização estratégica, próxima à Av. São Vicente e ao novo Hospital Estadual</p>
-            <div class="price-tag">R$ 890.000</div>
-        </div>
-    </section>
-
-    <!-- Property Details -->
-    <section class="property-details">
-        <div class="container">
-            <div class="details-grid">
-                <div class="main-content">
-                    <h2>📐 Detalhes do Imóvel</h2>
-
-                    <div class="location-info">
-                        <h3>📍 Localização Premium</h3>
-                        <p>Residencial Gramados, Franca-SP</p>
-                        <p>Excelente localização, próxima à Av. São Vicente e ao novo Hospital Estadual</p>
-                    </div>
-
-                    <div class="specs-grid">
-                        <div class="spec-item">
-                            <i class="fas fa-ruler-combined"></i>
-                            <h4>Terreno</h4>
-                            <p>220m² (10x22)</p>
-                        </div>
-                        <div class="spec-item">
-                            <i class="fas fa-home"></i>
-                            <h4>Área Construída</h4>
-                            <p>160m²</p>
-                        </div>
-                        <div class="spec-item">
-                            <i class="fas fa-bed"></i>
-                            <h4>Dormitórios</h4>
-                            <p>3 amplos (1 suíte)</p>
-                        </div>
-                        <div class="spec-item">
-                            <i class="fas fa-car"></i>
-                            <h4>Garagem</h4>
-                            <p>2 vagas cobertas</p>
-                        </div>
-                    </div>
-
-                    <h3>🏠 Características Principais</h3>
-                    <ul class="features-list">
-                        <li>Sala e copa integradas</li>
-                        <li>Lavanderia</li>
-                        <li>Área gourmet com churrasqueira</li>
-                        <li>Piscina aquecida</li>
-                        <li>Acabamento em porcelanato</li>
-                        <li>Aquecedor solar</li>
-                        <li>Armários planejados na cozinha e banheiros</li>
-                        <li>Iluminação 100% LED</li>
-                    </ul>
-
-                    <h3>📲 Tecnologia e Conforto</h3>
-                    <ul class="features-list">
-                        <li>Casa automatizada, controlada por tablet e Alexa</li>
-                        <li>Som ambiente integrado</li>
-                        <li>Fechadura inteligente na porta da sala</li>
-                        <li>Wi-Fi mesh com sinal forte em toda a casa</li>
-                    </ul>
-
-                    <h3>💰 Condições de Venda</h3>
-                    <p><strong>Valor:</strong> R$ 890.000</p>
-                    <p><strong>Aceita troca por terreno ou carro 🚘🏞️</strong></p>
-                </div>
-
-                <div class="sidebar">
-                    <div class="contact-card">
-                        <h3>Interessado?</h3>
-                        <p>Entre em contato conosco para agendar uma visita ou solicitar mais informações.</p>
-                        <a href="https://wa.me/5516992104013?text=Olá! Gostaria de saber mais sobre a casa no Residencial Gramados"
-                            class="whatsapp-button" target="_blank">
-                            <i class="fab fa-whatsapp"></i>
-                            Falar no WhatsApp
-                        </a>
-                    </div>
-
-                    <div class="contact-card">
-                        <h3>📞 Contato</h3>
-                        <p><strong>WhatsApp:</strong> <a href="https://wa.me/5516992104013" target="_blank">+55 16
-                                99210-4013</a></p>
-                        <p><strong>Localização:</strong> Franca-SP</p>
-                    </div>
-
-                    <div class="map-container">
-                        <iframe
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d20000.0!2d-47.3560275!3d-20.5226733!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0:0x0!2sRua%20Jos%C3%A9%20dos%20Reis%20de%20Souza,%20Franca-SP!5e0!3m2!1spt-BR!2sbr!4v1697800000000"
-                            width="100%" height="100%" style="border:0; border-radius: 10px;" allowfullscreen=""
-                            loading="lazy" referrerpolicy="no-referrer-when-downgrade">
-                        </iframe>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Gallery -->
-    <section class="gallery">
-        <div class="container">
-            <h2 style="text-align: center; color: #1e3c72; margin-bottom: 2rem;">📸 Galeria de Fotos</h2>
-            <div class="gallery-grid">
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_141553.jpg" alt="Casa Residencial Gramados - Foto 1" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_141711.jpg" alt="Casa Residencial Gramados - Foto 2" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_141753.jpg" alt="Casa Residencial Gramados - Foto 3" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_141808.jpg" alt="Casa Residencial Gramados - Foto 4" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_141831.jpg" alt="Casa Residencial Gramados - Foto 5" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_141909.jpg" alt="Casa Residencial Gramados - Foto 6" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_141950.jpg" alt="Casa Residencial Gramados - Foto 7" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_142010.jpg" alt="Casa Residencial Gramados - Foto 8" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_142101(0).jpg" alt="Casa Residencial Gramados - Foto 9" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_142138.jpg" alt="Casa Residencial Gramados - Foto 10" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_142224.jpg" alt="Casa Residencial Gramados - Foto 11" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_142248.jpg" alt="Casa Residencial Gramados - Foto 12" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_142320.jpg" alt="Casa Residencial Gramados - Foto 13" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_142412.jpg" alt="Casa Residencial Gramados - Foto 14" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_142439.jpg" alt="Casa Residencial Gramados - Foto 15" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_142510.jpg" alt="Casa Residencial Gramados - Foto 16" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_142538.jpg" alt="Casa Residencial Gramados - Foto 17" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_142555.jpg" alt="Casa Residencial Gramados - Foto 18" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_142635.jpg" alt="Casa Residencial Gramados - Foto 19" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_142656.jpg" alt="Casa Residencial Gramados - Foto 20" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_142719.jpg" alt="Casa Residencial Gramados - Foto 21" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_142731.jpg" alt="Casa Residencial Gramados - Foto 22" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_142804.jpg" alt="Casa Residencial Gramados - Foto 23" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_142821.jpg" alt="Casa Residencial Gramados - Foto 24" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_142911.jpg" alt="Casa Residencial Gramados - Foto 25" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_142938.jpg" alt="Casa Residencial Gramados - Foto 26" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_145920.jpg" alt="Casa Residencial Gramados - Foto 27" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/gramados/20250607_150000.jpg" alt="Casa Residencial Gramados - Foto 28" loading="lazy">
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Lightbox Modal -->
-    <div class="lightbox" id="lightbox">
-        <div class="lightbox-content">
-            <span class="lightbox-close" id="lightbox-close">&times;</span>
-            <button class="lightbox-nav lightbox-prev" id="lightbox-prev">&#10094;</button>
-            <img id="lightbox-image" src="" alt="Imagem ampliada">
-            <button class="lightbox-nav lightbox-next" id="lightbox-next">&#10095;</button>
-        </div>
+  <header class="nav">
+    <div class="wrap">
+      <a href="index.html" class="brand" aria-label="Brasil Imperial, início"><img src="assets/brand/logo-branco.svg" alt="Brasil Imperial Construtora" width="88" height="34"></a>
+      <nav class="nav-links" aria-label="Seções">
+        <a href="#casa">A casa</a>
+        <a href="#galeria">Fotos</a>
+        <a href="#localizacao">Localização</a>
+        <a href="#condicoes">Condições</a>
+      </nav>
+      <a class="btn btn-gold nav-cta" href="https://wa.me/5516992104013?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20a%20casa%20no%20Residencial%20Gramados." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Agendar visita</a>
+      <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
     </div>
+  </header>
+  <div class="mobile-menu" id="menu">
+    <a href="#casa">A casa</a>
+    <a href="#galeria">Fotos</a>
+    <a href="#localizacao">Localização</a>
+    <a href="#condicoes">Condições</a>
+    <a href="index.html">Início</a>
+    <a class="btn btn-gold" href="https://wa.me/5516992104013?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20a%20casa%20no%20Residencial%20Gramados." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Agendar visita</a>
+  </div>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <p>&copy; 2025 Brasil Imperial - Construtora e Incorporadora</p>
-        <p>Requinte em cada detalhe 🏡</p>
-    </footer>
+  <main>
+    <section class="p-hero hero">
+      <div class="hero-media">
+        <picture>
+          <source media="(max-width: 700px)" srcset="assets/img/gramados/piscina-vidro-640.webp">
+          <img src="assets/img/gramados/piscina-vidro.webp" alt="Piscina aquecida vista de dentro da casa" fetchpriority="high">
+        </picture>
+      </div>
+      <div class="wrap hero-inner">
+        <a class="back" href="index.html" data-reveal><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Todos os imóveis</a>
+        <p class="eyebrow" data-reveal style="--d:.15s;margin-top:28px">Pronta para morar · Franca-SP</p>
+        <h1 class="display" data-split style="--d:.3s;max-width:12ch">Casa no Residencial <em class="gold">Gramados.</em></h1>
+        <div class="p-price" data-reveal style="--d:.8s"><strong>R$ 890.000</strong><small>Aceita troca por terreno ou carro</small></div>
+      </div>
+    </section>
 
-    <!-- Botão Voltar ao Topo -->
-    <button class="back-to-top" id="back-to-top" title="Voltar ao topo">
-        <i class="fas fa-chevron-up"></i>
-    </button>
+    <section class="light" style="background:var(--white);color:var(--grafite)" aria-label="Números da casa">
+      <div class="wrap">
+        <div class="specs">
+          <div class="spec" data-reveal><b>220<small>m²</small></b><span>Terreno (10 × 22)</span></div>
+          <div class="spec" data-reveal style="--d:.08s"><b>160<small>m²</small></b><span>Área construída</span></div>
+          <div class="spec" data-reveal style="--d:.16s"><b>3</b><span>Dormitórios, 1 suíte</span></div>
+          <div class="spec" data-reveal style="--d:.24s"><b>2</b><span>Vagas cobertas</span></div>
+        </div>
+      </div>
+    </section>
 
-    <script>
-        // Header scroll effect
-        window.addEventListener('scroll', function () {
-            const header = document.querySelector('.header');
-            if (window.scrollY > 100) {
-                header.style.background = 'rgba(30, 60, 114, 0.95)';
-            } else {
-                header.style.background = 'linear-gradient(135deg, #1e3c72 0%, #2a5298 100%)';
-            }
-        });
+    <section class="section light" id="casa" style="background:var(--white);color:var(--grafite)">
+      <div class="wrap">
+        <div class="story">
+          <div class="story-media" data-reveal="scale"><img src="assets/img/gramados/sala-lustre-640.webp" srcset="assets/img/gramados/sala-lustre-640.webp 640w, assets/img/gramados/sala-lustre.webp 1126w" sizes="(max-width: 860px) 100vw, 50vw" alt="Sala com lustre de anéis e painel ripado" loading="lazy" data-par=".06"></div>
+          <div>
+            <p class="eyebrow" data-reveal>Viver e receber</p>
+            <h2 class="h2" data-split style="margin-top:14px">Tudo integrado, do jeito que a <em class="gold">família</em> gosta.</h2>
+            <ul class="story-list">
+              <li data-reveal>Sala e copa integradas</li>
+              <li data-reveal style="--d:.06s">Área gourmet com churrasqueira</li>
+              <li data-reveal style="--d:.12s">Piscina aquecida</li>
+              <li data-reveal style="--d:.18s">Lavanderia</li>
+            </ul>
+          </div>
+        </div>
 
-        // Botão Voltar ao Topo
-        const backToTopButton = document.getElementById('back-to-top');
-        
-        // Mostrar/ocultar botão baseado no scroll
-        window.addEventListener('scroll', function() {
-            if (window.scrollY > 300) {
-                backToTopButton.classList.add('show');
-            } else {
-                backToTopButton.classList.remove('show');
-            }
-        });
-        
-        // Scroll suave ao clicar no botão
-        backToTopButton.addEventListener('click', function() {
-            window.scrollTo({
-                top: 0,
-                behavior: 'smooth'
-            });
-        });
+        <div class="story rev">
+          <div class="story-media" data-reveal="scale"><img src="assets/img/gramados/suite-bancada-640.webp" srcset="assets/img/gramados/suite-bancada-640.webp 640w, assets/img/gramados/suite-bancada.webp 1126w" sizes="(max-width: 860px) 100vw, 50vw" alt="Bancada escura com metais dourados no banheiro da suíte" loading="lazy" data-par=".06"></div>
+          <div>
+            <p class="eyebrow" data-reveal>Acabamento</p>
+            <h2 class="h2" data-split style="margin-top:14px">Materiais escolhidos para <em class="gold">durar.</em></h2>
+            <ul class="story-list">
+              <li data-reveal>Porcelanato em toda a casa</li>
+              <li data-reveal style="--d:.06s">Armários planejados na cozinha e nos banheiros</li>
+              <li data-reveal style="--d:.12s">Iluminação 100% LED</li>
+              <li data-reveal style="--d:.18s">Aquecedor solar</li>
+            </ul>
+          </div>
+        </div>
 
-        // Lightbox Gallery
-        const galleryItems = document.querySelectorAll('.gallery-item img');
-        const lightbox = document.getElementById('lightbox');
-        const lightboxImage = document.getElementById('lightbox-image');
-        const lightboxClose = document.getElementById('lightbox-close');
-        const lightboxPrev = document.getElementById('lightbox-prev');
-        const lightboxNext = document.getElementById('lightbox-next');
-        let currentImageIndex = 0;
+        <div class="story">
+          <div class="story-media" data-reveal="scale"><img src="assets/img/gramados/cozinha-ilha-640.webp" srcset="assets/img/gramados/cozinha-ilha-640.webp 640w, assets/img/gramados/cozinha-ilha.webp 1126w" sizes="(max-width: 860px) 100vw, 50vw" alt="Cozinha com ilha em granito preto e armários planejados" loading="lazy" data-par=".06"></div>
+          <div>
+            <p class="eyebrow" data-reveal>Tecnologia e conforto</p>
+            <h2 class="h2" data-split style="margin-top:14px">Uma casa que <em class="gold">responde.</em></h2>
+            <ul class="story-list">
+              <li data-reveal>Automação controlada por tablet e pela Alexa</li>
+              <li data-reveal style="--d:.06s">Som ambiente integrado</li>
+              <li data-reveal style="--d:.12s">Fechadura inteligente na porta da sala</li>
+              <li data-reveal style="--d:.18s">Wi-Fi mesh com sinal forte em toda a casa</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        // Array com todas as imagens
-        const images = Array.from(galleryItems).map(img => img.src);
+    <section class="section" id="galeria">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow" data-reveal>Fotos</p>
+          <h2 class="h2" data-split style="margin-top:14px">Conheça cada <em class="gold">ambiente.</em></h2>
+          <p class="lead" data-reveal>Toque numa foto para ver em tela cheia.</p>
+        </div>
+        <div class="gallery">
+          <button data-full="assets/img/gramados/fachada.webp" aria-label="Ampliar: Fachada" data-reveal="fade" style="--d:0.00s"><img src="assets/img/gramados/fachada-640.webp" alt="Fachada" loading="lazy"></button>
+          <button data-full="assets/img/gramados/fachada-frente.webp" aria-label="Ampliar: Fachada e garagem" data-reveal="fade" style="--d:0.06s"><img src="assets/img/gramados/fachada-frente-640.webp" alt="Fachada e garagem" loading="lazy"></button>
+          <button data-full="assets/img/gramados/sala-lustre.webp" aria-label="Ampliar: Sala com lustre" data-reveal="fade" style="--d:0.12s"><img src="assets/img/gramados/sala-lustre-640.webp" alt="Sala com lustre" loading="lazy"></button>
+          <button data-full="assets/img/gramados/sala.webp" aria-label="Ampliar: Sala" data-reveal="fade" style="--d:0.18s"><img src="assets/img/gramados/sala-640.webp" alt="Sala" loading="lazy"></button>
+          <button data-full="assets/img/gramados/sala-integrada.webp" aria-label="Ampliar: Sala integrada" data-reveal="fade" style="--d:0.00s"><img src="assets/img/gramados/sala-integrada-640.webp" alt="Sala integrada" loading="lazy"></button>
+          <button data-full="assets/img/gramados/cozinha-ilha.webp" aria-label="Ampliar: Cozinha com ilha" data-reveal="fade" style="--d:0.06s"><img src="assets/img/gramados/cozinha-ilha-640.webp" alt="Cozinha com ilha" loading="lazy"></button>
+          <button data-full="assets/img/gramados/cozinha.webp" aria-label="Ampliar: Cozinha" data-reveal="fade" style="--d:0.12s"><img src="assets/img/gramados/cozinha-640.webp" alt="Cozinha" loading="lazy"></button>
+          <button data-full="assets/img/gramados/cozinha-pia.webp" aria-label="Ampliar: Pia da cozinha" data-reveal="fade" style="--d:0.18s"><img src="assets/img/gramados/cozinha-pia-640.webp" alt="Pia da cozinha" loading="lazy"></button>
+          <button data-full="assets/img/gramados/gourmet.webp" aria-label="Ampliar: Área gourmet" data-reveal="fade" style="--d:0.00s"><img src="assets/img/gramados/gourmet-640.webp" alt="Área gourmet" loading="lazy"></button>
+          <button data-full="assets/img/gramados/piscina-vidro.webp" aria-label="Ampliar: Piscina vista da casa" data-reveal="fade" style="--d:0.06s"><img src="assets/img/gramados/piscina-vidro-640.webp" alt="Piscina vista da casa" loading="lazy"></button>
+          <button data-full="assets/img/gramados/piscina.webp" aria-label="Ampliar: Piscina aquecida" data-reveal="fade" style="--d:0.12s"><img src="assets/img/gramados/piscina-640.webp" alt="Piscina aquecida" loading="lazy"></button>
+          <button data-full="assets/img/gramados/suite.webp" aria-label="Ampliar: Banheiro da suíte" data-reveal="fade" style="--d:0.18s"><img src="assets/img/gramados/suite-640.webp" alt="Banheiro da suíte" loading="lazy"></button>
+          <button data-full="assets/img/gramados/suite-bancada.webp" aria-label="Ampliar: Bancada da suíte" data-reveal="fade" style="--d:0.00s"><img src="assets/img/gramados/suite-bancada-640.webp" alt="Bancada da suíte" loading="lazy"></button>
+          <button data-full="assets/img/gramados/banheiro.webp" aria-label="Ampliar: Banheiro" data-reveal="fade" style="--d:0.06s"><img src="assets/img/gramados/banheiro-640.webp" alt="Banheiro" loading="lazy"></button>
+          <button data-full="assets/img/gramados/banheiro-bancada.webp" aria-label="Ampliar: Bancada do banheiro" data-reveal="fade" style="--d:0.12s"><img src="assets/img/gramados/banheiro-bancada-640.webp" alt="Bancada do banheiro" loading="lazy"></button>
+          <button data-full="assets/img/gramados/quarto-1.webp" aria-label="Ampliar: Dormitório" data-reveal="fade" style="--d:0.18s"><img src="assets/img/gramados/quarto-1-640.webp" alt="Dormitório" loading="lazy"></button>
+          <button data-full="assets/img/gramados/quarto-2.webp" aria-label="Ampliar: Dormitório" data-reveal="fade" style="--d:0.00s"><img src="assets/img/gramados/quarto-2-640.webp" alt="Dormitório" loading="lazy"></button>
+          <button data-full="assets/img/gramados/quarto-3.webp" aria-label="Ampliar: Dormitório" data-reveal="fade" style="--d:0.06s"><img src="assets/img/gramados/quarto-3-640.webp" alt="Dormitório" loading="lazy"></button>
+          <button data-full="assets/img/gramados/quarto-4.webp" aria-label="Ampliar: Dormitório" data-reveal="fade" style="--d:0.12s"><img src="assets/img/gramados/quarto-4-640.webp" alt="Dormitório" loading="lazy"></button>
+          <button data-full="assets/img/gramados/quarto-5.webp" aria-label="Ampliar: Dormitório" data-reveal="fade" style="--d:0.18s"><img src="assets/img/gramados/quarto-5-640.webp" alt="Dormitório" loading="lazy"></button>
+          <button data-full="assets/img/gramados/lateral.webp" aria-label="Ampliar: Corredor lateral" data-reveal="fade" style="--d:0.00s"><img src="assets/img/gramados/lateral-640.webp" alt="Corredor lateral" loading="lazy"></button>
+          <button data-full="assets/img/gramados/corredor.webp" aria-label="Ampliar: Área lateral" data-reveal="fade" style="--d:0.06s"><img src="assets/img/gramados/corredor-640.webp" alt="Área lateral" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
 
-        // Abrir lightbox ao clicar em uma imagem
-        galleryItems.forEach((img, index) => {
-            img.addEventListener('click', function() {
-                currentImageIndex = index;
-                lightboxImage.src = images[currentImageIndex];
-                lightbox.classList.add('active');
-                document.body.style.overflow = 'hidden';
-            });
-        });
+    <section class="section paper light" id="localizacao" style="color:var(--grafite)">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow" data-reveal>Localização</p>
+          <h2 class="h2" data-split style="margin-top:14px">Perto do que <em class="gold">importa.</em></h2>
+          <p class="lead" data-reveal>Residencial Gramados, Franca-SP. Pertinho da Av. São Vicente e do novo Hospital Estadual.</p>
+        </div>
+        <div class="map" data-reveal="scale">
+          <iframe title="Mapa do Residencial Gramados" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d20000.0!2d-47.3560275!3d-20.5226733!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0:0x0!2sRua%20Jos%C3%A9%20dos%20Reis%20de%20Souza,%20Franca-SP!5e0!3m2!1spt-BR!2sbr!4v1697800000000" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
 
-        // Fechar lightbox
-        lightboxClose.addEventListener('click', function() {
-            lightbox.classList.remove('active');
-            document.body.style.overflow = 'auto';
-        });
+    <section class="section light" id="condicoes" style="background:var(--white);color:var(--grafite)">
+      <div class="wrap">
+        <div class="deal" data-reveal="scale">
+          <div>
+            <p class="eyebrow">Condições</p>
+            <div class="price-big" style="margin-top:14px">R$ 890 mil</div>
+            <p>Aceita troca por terreno ou carro. Agende uma visita e conheça a casa pessoalmente.</p>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="https://wa.me/5516992104013?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20a%20casa%20no%20Residencial%20Gramados." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Agendar visita</a>
+            <a class="btn btn-ghost" href="tel:+5516992104013">Ligar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-        // Fechar ao clicar fora da imagem
-        lightbox.addEventListener('click', function(e) {
-            if (e.target === lightbox) {
-                lightbox.classList.remove('active');
-                document.body.style.overflow = 'auto';
-            }
-        });
+  <footer class="footer">
+    <div class="wrap">
+      <a href="index.html"><img src="assets/brand/logo-branco.svg" alt="Brasil Imperial Construtora" width="78" height="30" loading="lazy"></a>
+      <span>© <span data-year>2026</span> Brasil Imperial · Construtora e Incorporadora · Franca-SP</span>
+    </div>
+  </footer>
 
-        // Navegação anterior
-        lightboxPrev.addEventListener('click', function(e) {
-            e.stopPropagation();
-            currentImageIndex = (currentImageIndex - 1 + images.length) % images.length;
-            lightboxImage.src = images[currentImageIndex];
-        });
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Foto em tela cheia">
+    <img alt="">
+    <button class="lb-btn lb-close" aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <button class="lb-btn lb-prev" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+    <button class="lb-btn lb-next" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+    <div class="lb-count"></div>
+  </div>
 
-        // Navegação próxima
-        lightboxNext.addEventListener('click', function(e) {
-            e.stopPropagation();
-            currentImageIndex = (currentImageIndex + 1) % images.length;
-            lightboxImage.src = images[currentImageIndex];
-        });
-
-        // Navegação com teclado
-        document.addEventListener('keydown', function(e) {
-            if (lightbox.classList.contains('active')) {
-                if (e.key === 'ArrowLeft') {
-                    currentImageIndex = (currentImageIndex - 1 + images.length) % images.length;
-                    lightboxImage.src = images[currentImageIndex];
-                } else if (e.key === 'ArrowRight') {
-                    currentImageIndex = (currentImageIndex + 1) % images.length;
-                    lightboxImage.src = images[currentImageIndex];
-                } else if (e.key === 'Escape') {
-                    lightbox.classList.remove('active');
-                    document.body.style.overflow = 'auto';
-                }
-            }
-        });
-    </script>
+  <div class="sticky-cta"><div><b>R$ 890.000</b><small>Casa no Residencial Gramados</small></div><a class="btn btn-gold" href="https://wa.me/5516992104013?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20a%20casa%20no%20Residencial%20Gramados." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Agendar visita</a></div>
+  <a class="wa-float" href="https://wa.me/5516992104013?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20a%20casa%20no%20Residencial%20Gramados." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+  <script src="assets/js/site.js" defer></script>
 </body>
-
 </html>
