@@ -10,6 +10,7 @@ Site institucional publicado pelo GitHub Pages em https://construtorabrasilimper
 - `assets/brand/`: logos e símbolo (os mesmos do app Obra).
 - `assets/img/gramados/`: fotos otimizadas (WebP, versão de 640 px para o celular). Os originais ficam em `images/gramados/`.
 - `assets/img/og*.jpg`: imagens de compartilhamento (WhatsApp, redes).
+- `tools/versionar.py`: depois de mexer no CSS ou no JS, rode `python3 tools/versionar.py`. Ele carimba `?v=<hash>` nos links das páginas, para o navegador não misturar HTML novo com CSS/JS antigo do cache.
 
 ## Animações
 
