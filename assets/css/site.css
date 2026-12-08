@@ -539,8 +539,6 @@ em.gold, .gold { color: var(--gold); font-style: italic; }
 .tower.t1 { height: 100%; }
 .tower.t2 { height: 78%; }
 .in .tower, .tower.in { transform: none; }
-.tower span { position: absolute; left: 0; right: 0; top: -38px; font-family: var(--serif); color: var(--gold); font-size: 22px; opacity: 0; transition: opacity .8s 1.4s; }
-.in .tower span { opacity: 1; }
 .ground { width: min(520px, 86vw); height: 1.5px; margin: 0 auto; background: linear-gradient(90deg, transparent, rgba(255,215,0,.8), transparent); }
 .sold { background: rgba(255,255,255,.14); }
 .sold::before { background: #9ad29a; box-shadow: 0 0 0 4px rgba(154,210,154,.18); }
