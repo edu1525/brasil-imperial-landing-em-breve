@@ -48,15 +48,57 @@
     mWords = [...p.querySelectorAll('.mw')];
   }
 
-  // Galeria horizontal: distância que a faixa anda
-  const hs = document.querySelector('.hscroll');
-  const track = hs && hs.querySelector('.htrack');
-  const measure = () => {
-    if (track) hs.style.setProperty('--dist', `${Math.max(0, track.scrollWidth - window.innerWidth)}px`);
-  };
-  measure();
-  window.addEventListener('resize', measure);
-  window.addEventListener('load', measure);
+  // Carrossel do acabamento: setas, barra de posição, arrastar com o mouse e um aceno de "deslize"
+  const track = document.querySelector('.htrack');
+  if (track) {
+    const sec = track.closest('section');
+    const bar = sec.querySelector('.hbar');
+    const prev = sec.querySelector('.harrow[data-dir="-1"]');
+    const next = sec.querySelector('.harrow[data-dir="1"]');
+    const update = () => {
+      const max = track.scrollWidth - track.clientWidth;
+      const vis = track.clientWidth / track.scrollWidth;
+      const pos = max > 0 ? track.scrollLeft / max : 0;
+      bar.style.setProperty('--hw', `${(vis * 100).toFixed(1)}%`);
+      bar.style.setProperty('--hx', `${((pos * (1 - vis)) / vis * 100).toFixed(1)}%`);
+      if (prev) prev.disabled = track.scrollLeft < 4;
+      if (next) next.disabled = track.scrollLeft > max - 4;
+    };
+    const step = () => (track.querySelector('.hitem')?.getBoundingClientRect().width || 300) + 16;
+    sec.querySelectorAll('.harrow').forEach((b) => b.addEventListener('click', () => {
+      track.scrollBy({ left: step() * Number(b.dataset.dir), behavior: reduce ? 'auto' : 'smooth' });
+    }));
+    track.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    window.addEventListener('load', update);
+    update();
+    // Arrastar com o mouse no computador (no celular o dedo já desliza)
+    let down = false, x0 = 0, s0 = 0, moved = false;
+    track.addEventListener('pointerdown', (e) => {
+      if (e.pointerType !== 'mouse') return;
+      down = true; moved = false; x0 = e.clientX; s0 = track.scrollLeft;
+    });
+    window.addEventListener('pointermove', (e) => {
+      if (!down) return;
+      const dx = e.clientX - x0;
+      if (Math.abs(dx) > 4) { moved = true; track.classList.add('drag'); }
+      track.scrollLeft = s0 - dx;
+    });
+    window.addEventListener('pointerup', () => {
+      if (!down) return;
+      down = false; track.classList.remove('drag');
+      if (moved) track.scrollBy({ left: 0 });
+    });
+    // Na primeira vez que aparece, a faixa "acena" para mostrar que desliza
+    if (!reduce) {
+      const hint = new IntersectionObserver(([e]) => {
+        if (e.isIntersecting) { track.classList.add('nudge'); hint.disconnect(); }
+      }, { threshold: 0.6 });
+      hint.observe(track);
+      track.addEventListener('animationend', () => track.classList.remove('nudge'));
+      track.addEventListener('pointerdown', () => track.classList.remove('nudge'));
+    }
+  }
 
   const pinned = [...document.querySelectorAll('[data-pin]')];
   const parallax = [...document.querySelectorAll('[data-par]')];
