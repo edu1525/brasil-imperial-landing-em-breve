@@ -287,8 +287,6 @@ em.gold, .gold { color: var(--gold); font-style: italic; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
 .chips span { font-size: 13px; padding: 7px 12px; border: 1px solid rgba(255,255,255,.25); border-radius: 999px; color: rgba(255,255,255,.88); }
 .card .link-arrow { margin-top: 24px; color: var(--white); }
-.card-apto { background: radial-gradient(120% 80% at 80% 0%, #3a3320 0%, var(--grafite) 45%, var(--ink) 100%); }
-.card-apto .card-art { position: absolute; z-index: -2; right: -12%; top: 8%; width: 78%; opacity: .16; }
 
 /* Carrossel do acabamento: desliza para o lado com o dedo */
 .hscroll { background: var(--ink); color: var(--white); }
@@ -492,14 +490,6 @@ em.gold, .gold { color: var(--gold); font-style: italic; }
 .sticky-cta .btn { padding: 12px 18px; font-size: 14px; }
 @media (max-width: 860px) { .sticky-cta { display: flex; } .page-imovel .wa-float { display: none; } }
 
-.apto-hero-art { position: absolute; right: -10%; top: 10%; width: 90%; max-width: 900px; opacity: .1; }
-.apto-hero-art path { fill: none; stroke: var(--gold); stroke-width: 1.2; }
-.soon {
-  border-radius: 28px; aspect-ratio: 4 / 5; display: grid; place-items: center; text-align: center; padding: 32px;
-  background: radial-gradient(120% 90% at 70% 10%, #3a3320 0%, var(--grafite) 50%, var(--ink) 100%); color: var(--white);
-}
-.soon img { width: 90px; margin: 0 auto 20px; opacity: .9; }
-.soon p { margin: 0; color: var(--muted-dark); }
 
 /* Menos movimento: tudo aparece parado e as seções fixas viram seções comuns. */
 @media (prefers-reduced-motion: reduce) {
