@@ -392,6 +392,12 @@ em.gold, .gold { color: var(--gold); font-style: italic; }
 .p-hero { position: relative; height: 100svh; min-height: 560px; overflow: hidden; background: var(--ink); color: var(--white); display: flex; align-items: flex-end; }
 .p-hero .hero-media img { animation: heroZoom 2.4s var(--ease-out) both; }
 .p-hero .hero-inner { padding-bottom: clamp(40px, 9vh, 96px); }
+/* Nas páginas dos imóveis o texto fica sobre a foto: fundo mais escuro embaixo e uma sombra leve nas letras */
+.p-hero .hero-media::after {
+  background: linear-gradient(180deg, rgba(12,12,13,.5) 0%, rgba(12,12,13,.12) 22%, rgba(12,12,13,.55) 40%, rgba(12,12,13,.86) 58%, rgba(12,12,13,.95) 78%, rgba(12,12,13,.98) 100%);
+}
+.p-hero .hero-inner { text-shadow: 0 2px 18px rgba(0,0,0,.45); }
+.p-hero .hero-inner .eyebrow { text-shadow: 0 1px 10px rgba(0,0,0,.7); }
 .back { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; opacity: .8; transition: opacity .3s; }
 .back:hover { opacity: 1; }
 .back svg { width: 16px; height: 16px; }
