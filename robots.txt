@@ -1,8 +1,7 @@
 User-agent: *
 Allow: /
+# Originais das fotos e a página antiga de prévia não precisam aparecer na busca
+Disallow: /images/
+Disallow: /social-preview.html
 
-# Sitemap
-Sitemap: https://construtorabrasilimperial.com.br/sitemap.xml
-
-# Crawl-delay
-Crawl-delay: 1 
+Sitemap: https://www.construtorabrasilimperial.com.br/sitemap.xml
