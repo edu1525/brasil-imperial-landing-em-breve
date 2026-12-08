@@ -377,6 +377,9 @@ em.gold, .gold { color: var(--gold); font-style: italic; }
 .footer { background: var(--ink); color: var(--muted-dark); border-top: 1px solid var(--line); padding: 40px 0; font-size: 13px; }
 .footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; }
 .footer img { height: 30px; width: auto; opacity: .85; }
+.footer-ig { display: inline-flex; align-items: center; gap: 8px; color: var(--muted-dark); font-size: 14px; transition: color .3s; }
+.footer-ig:hover { color: var(--white); }
+.footer-ig svg { width: 20px; height: 20px; color: var(--gold); }
 
 /* WhatsApp flutuante */
 .wa-float {
